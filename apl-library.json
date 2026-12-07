@@ -1,0 +1,20 @@
+{
+  "name": "ccimport",
+  "package": "ccimport",
+  "version": "1.0.0",
+  "title": "مكتبة ccimport — مكتبة ccimport للغة APL للغة APL",
+  "description": "مكتبة ccimport للغة APL. كلمات عربية للغة APL تلف حزمة ccimport.",
+  "entry": "ccimport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ccimport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ccimport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ccimport"
+}
